@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.session*
+.venv/
+build/
+dist/
+release/
+*.spec
+.superpowers/
+connection.json
+settings.json
+custom-alarm.*
+preset-*.wav
+user-data/
+.env
+.env.*
